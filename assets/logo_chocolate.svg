@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor" color="#5D4037">
+  <!-- Chocolate / Cocoa Drop Icon -->
+  <path d="M32 2 C32 2 4 34 4 46 A28 28 0 0 0 60 46 C60 34 32 2 32 2 Z" fill="#3E2723"/>
+  <!-- Shine/Highlight -->
+  <path d="M36 12 C36 12 50 35 50 45 A16 16 0 0 1 40 58" fill="none" stroke="#6D4C41" stroke-width="3" stroke-linecap="round"/>
+</svg>
